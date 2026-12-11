@@ -1,4 +1,4 @@
-﻿program Lab4;
+﻿чёprogram Lab4;
 
 uses
   GraphABC;
